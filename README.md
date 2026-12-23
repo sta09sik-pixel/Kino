@@ -45,18 +45,4 @@ python -m unittest test_app.py
 | :---: | :---: | :---: |
 | ![Авторизация](screenshots/flow1.png) | ![Корзина](screenshots/flow2.png) | ![Обновление](screenshots/flow3.png) |
 
-## Скриншоты работы системы и тестирования
 
-### Миграции БД и тестирование
-![Скриншот 1](screenshots/1.jpg)
-![Скриншот 2](screenshots/2.jpg)
-
-### Интерфейс, поиск, фильтрация и обработка ошибок
-![Скриншот 3](screenshots/3.jpg)
-![Скриншот 4](screenshots/4.jpg)
-![Скриншот 5](screenshots/5.jpg)
-
-### Функционал клиента, менеджера и администратора
-![Скриншот 6](screenshots/6.jpg)
-![Скриншот 7](screenshots/7.jpg)
-![Скриншот 8](screenshots/8.jpg)
